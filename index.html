@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Vitrine de Produtos Com Formulário</title>
+  </head>
+  <body>
+    <header class="bg-white shadow-md">
+      <nav class="max-w-7xl mx-auto px-4 py-4" aria-label="Navegação principal">
+        <div
+          class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4"
+        >
+          <a
+            href="#"
+            class="text-2xl font-bold text-blue-600 hover:text-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-400 rounded w-fit"
+          >
+            Bazar do Gabriel
+          </a>
+
+          <ul class="flex flex-wrap gap-4 sm:gap-6">
+            <li>
+              <a
+                href="#home"
+                class="text-gray-700 hover:text-blue-600 transition focus:outline-none focus:ring-2 focus:ring-blue-400 rounded px-2 py-1"
+              >
+                Início
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="#produtos"
+                class="text-gray-700 hover:text-blue-600 transition focus:outline-none focus:ring-2 focus:ring-blue-400 rounded px-2 py-1"
+              >
+                Produtos
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="#sobre"
+                class="text-gray-700 hover:text-blue-600 transition focus:outline-none focus:ring-2 focus:ring-blue-400 rounded px-2 py-1"
+              >
+                Sobre
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="#contato"
+                class="text-gray-700 hover:text-blue-600 transition focus:outline-none focus:ring-2 focus:ring-blue-400 rounded px-2 py-1"
+              >
+                Contato
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="bg-gray-100" aria-labelledby="hero-section">
+        <div class="max-w-7xl mx-auto px-6 py-20 text-center">
+          <h1
+            id="hero-section"
+            class="text-4xl md:text-6xl font-extrabold text-gray-900 leading-tight"
+          >
+            Descubra Produtos Incríveis
+          </h1>
+
+          <p class="mt-6 text-lg md:text-xl text-gray-600 max-w-2xl mx-auto">
+            Encontre os melhores produtos com qualidade, preço acessível e
+            entrega rápida para todo o Brasil.
+          </p>
+
+          <a
+            href="#produtos"
+            class="inline-block mt-8 bg-blue-600 text-white font-semibold px-8 py-4 rounded-lg shadow-md hover:bg-blue-700 transition duration-300 focus:outline-none focus:ring-4 focus:ring-blue-300"
+          >
+            Garanta o seu
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <section
+      id="produtos"
+      class="max-w-7xl mx-auto px-6 py-16"
+      aria-labelledby="titulo-produtos"
+    >
+      <div class="text-center mb-12">
+        <h2
+          id="titulo-produtos"
+          class="text-3xl md:text-4xl font-bold text-gray-900"
+        >
+          Produtos em Destaque
+        </h2>
+
+        <p class="mt-4 text-gray-600">
+          Confira alguns dos produtos mais vendidos da nossa loja.
+        </p>
+      </div>
+
+      <!--GRID-->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!--CARD 1-->
+        <article
+          class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+            alt="Tênis esportivo vermelho"
+            class="w-full h-64 object-cover"
+          />
+
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-gray-900">Tênis Esportivo</h3>
+
+            <p class="mt-2 text-gray-600">
+              Conforto e estilo para o seu dia a dia.
+            </p>
+
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-2xl font-bold text-blue-600"> R$ 299,00 </span>
+
+              <button
+                class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition focus:outline-none focus:ring-4 focus:ring-blue-300"
+                aria-label="Comprar Tênis Esportivo"
+              >
+                Comprar
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!--CARD 2-->
+        <article
+          class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+            alt="Relógio moderno"
+            class="w-full h-64 object-cover"
+          />
+
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-gray-900">Relógio Premium</h3>
+
+            <p class="mt-2 text-gray-600">
+              Elegância e sofisticação em cada detalhe.
+            </p>
+
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-2xl font-bold text-blue-600"> R$ 499,00 </span>
+
+              <button
+                class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition focus:outline-none focus:ring-4 focus:ring-blue-300"
+                aria-label="Comprar Relógio Premium"
+              >
+                Comprar
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!--CARD 3-->
+        <article
+          class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+            alt="Smartphone moderno"
+            class="w-full h-64 object-cover"
+          />
+
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-gray-900">Smartphone X</h3>
+
+            <p class="mt-2 text-gray-600">
+              Tecnologia avançada para o seu cotidiano.
+            </p>
+
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-2xl font-bold text-blue-600">
+                R$ 1.999,00
+              </span>
+
+              <button
+                class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition focus:outline-none focus:ring-4 focus:ring-blue-300"
+                aria-label="Comprar Smartphone X"
+              >
+                Comprar
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section
+      id="contato"
+      class="bg-gray-100 py-16"
+      aria-labelledby="titulo-contato"
+    >
+      <div id="container-form" class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-12">
+          <h2
+            id="titulo-contato"
+            class="text-3xl md:text-4xl font-bold text-gray-900"
+          >
+            Entre em Contato
+          </h2>
+
+          <p class="mt-4 text-gray-600">
+            Tem alguma dúvida ou sugestão? Fale com a gente!
+          </p>
+        </div>
+
+        <form
+          class="max-w-2xl mx-auto bg-white p-6 md:p-8 rounded-xl shadow-md space-y-6"
+          aria-label="Formulário de contato"
+        >
+          <div>
+            <label for="nome" class="block text-sm font-medium text-gray-700">
+              Nome
+            </label>
+            <input
+              type="text"
+              id="nome"
+              name="nome"
+              required
+              class="mt-1 w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-400 focus:outline-none"
+              placeholder="Seu nome"
+            />
+          </div>
+
+          <div>
+            <label for="email" class="block text-sm font-medium text-gray-700">
+              Email
+            </label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              class="mt-1 w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-400 focus:outline-none"
+              placeholder="seu@email.com"
+            />
+          </div>
+
+          <div>
+            <label
+              for="mensagem"
+              class="block text-sm font-medium text-gray-700"
+            >
+              Mensagem
+            </label>
+            <textarea
+              id="mensagem"
+              name="mensagem"
+              rows="4"
+              required
+              class="mt-1 w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-400 focus:outline-none resize-none"
+              placeholder="Digite sua mensagem..."
+            ></textarea>
+          </div>
+
+          <div class="text-center">
+            <button
+              type="submit"
+              class="w-full sm:w-auto bg-blue-600 text-white font-semibold px-6 py-3 rounded-lg hover:bg-blue-700 transition focus:outline-none focus:ring-4 focus:ring-blue-300"
+            >
+              Enviar Mensagem
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="bg-white border-t" aria-label="Rodapé do site">
+      <div class="max-w-7xl mx-auto px-6 py-6 text-center">
+        <p class="text-gray-600 text-sm">&copy; 2026 - Bazar do Gabriel</p>
+      </div>
+    </footer>
+
+    <script src="form.js"></script>
+  </body>
+</html>
